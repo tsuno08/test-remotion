@@ -119,4 +119,4 @@ dist
 # Remotion
 remotion/index-bundle.js
 render
-out.*
+*.mp4
